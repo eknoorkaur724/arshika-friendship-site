@@ -1,0 +1,175 @@
+/* styles.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://www.transparenttextures.com/patterns/cubes.png'), linear-gradient(to right, #ffd6e8, #ffe6f0);
+  background-blend-mode: overlay;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #4a1c40;
+}
+
+h1, h2, h3 {
+  color: #d63384;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  background: #ff69b4;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: background 0.3s;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+a:hover {
+  background: #e75480;
+}
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background: rgba(255, 240, 245, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  background: #ffe4ec;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+  position: relative;
+}
+
+.card:hover {
+  background: #ffdee9;
+}
+
+/* Highlight inside jokes */
+.card.inside-joke {
+  border: 2px dashed #ff69b4;
+  background-color: #fff0f6;
+  animation: popIn 1s ease-in-out;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.9); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+button {
+  background: #ff69b4;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ff1493;
+}
+
+/* Flip card styles */
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+  margin: 20px auto;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-size: 18px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.flip-card-front {
+  background-color: #f8bbd0;
+  color: #4a1c40;
+}
+
+.flip-card-back {
+  background-color: #f48fb1;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+/* Manifestation Cards */
+.manifest-card {
+  background: linear-gradient(135deg, #ffd6e8, #ffeaf4);
+  padding: 20px;
+  margin: 15px 0;
+  border-left: 6px double #ff1493;
+  border-radius: 15px;
+  font-size: 18px;
+  color: #6a1b4d;
+  box-shadow: 2px 2px 15px rgba(255,105,180,0.3);
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.manifest-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(255, 20, 147, 0.4);
+}
+
+.manifest-card::before {
+  content: "✨";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  font-size: 24px;
+}
+
+/* Confession text block instead of buttons */
+.confession {
+  background: #fff0fa;
+  border: 2px solid #ffb6c1;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  font-size: 20px;
+  color: #6a1b4d;
+  box-shadow: 0 6px 16px rgba(255, 192, 203, 0.4);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.confession strong {
+  color: #d63384;
+  background: #ffe4ec;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
